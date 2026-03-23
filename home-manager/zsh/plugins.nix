@@ -1,11 +1,11 @@
-{ config, pkgs, ...}:
+{ config, pkgs, ... }:
 
 {
-    programs.zsh.oh-my-zsh = {
-    	enable = true;
-	plugins = [
-	    "git"
-	];
-	theme = "kphoen";
-    };
+  programs.zsh.oh-my-zsh = {
+    enable = true;
+    plugins = [
+      "git"
+    ];
+    theme = "kphoen";
+  };
 }
